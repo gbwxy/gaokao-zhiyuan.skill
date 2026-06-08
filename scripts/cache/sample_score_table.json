@@ -1,0 +1,114 @@
+{
+  "year": 2024,
+  "province": "示例省",
+  "subject": "理科",
+  "fetch_time": "2026-06-08T18:57:57.484003",
+  "total_students": 100000,
+  "scores": {
+    "700": {
+      "count": 5,
+      "cumulative": 50,
+      "rank": 50
+    },
+    "695": {
+      "count": 8,
+      "cumulative": 58,
+      "rank": 58
+    },
+    "690": {
+      "count": 15,
+      "cumulative": 200,
+      "rank": 200
+    },
+    "685": {
+      "count": 25,
+      "cumulative": 400,
+      "rank": 400
+    },
+    "680": {
+      "count": 45,
+      "cumulative": 800,
+      "rank": 800
+    },
+    "675": {
+      "count": 65,
+      "cumulative": 1300,
+      "rank": 1300
+    },
+    "670": {
+      "count": 100,
+      "cumulative": 2500,
+      "rank": 2500
+    },
+    "665": {
+      "count": 140,
+      "cumulative": 4000,
+      "rank": 4000
+    },
+    "660": {
+      "count": 200,
+      "cumulative": 6000,
+      "rank": 6000
+    },
+    "655": {
+      "count": 280,
+      "cumulative": 8500,
+      "rank": 8500
+    },
+    "650": {
+      "count": 400,
+      "cumulative": 12000,
+      "rank": 12000
+    },
+    "645": {
+      "count": 500,
+      "cumulative": 16500,
+      "rank": 16500
+    },
+    "640": {
+      "count": 700,
+      "cumulative": 22000,
+      "rank": 22000
+    },
+    "635": {
+      "count": 850,
+      "cumulative": 28000,
+      "rank": 28000
+    },
+    "630": {
+      "count": 1000,
+      "cumulative": 35000,
+      "rank": 35000
+    },
+    "625": {
+      "count": 1200,
+      "cumulative": 43000,
+      "rank": 43000
+    },
+    "620": {
+      "count": 1500,
+      "cumulative": 52000,
+      "rank": 52000
+    },
+    "615": {
+      "count": 1700,
+      "cumulative": 62000,
+      "rank": 62000
+    },
+    "610": {
+      "count": 2000,
+      "cumulative": 72000,
+      "rank": 72000
+    },
+    "605": {
+      "count": 2200,
+      "cumulative": 83000,
+      "rank": 83000
+    },
+    "600": {
+      "count": 2500,
+      "cumulative": 95000,
+      "rank": 95000
+    }
+  }
+}

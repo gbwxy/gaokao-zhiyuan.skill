@@ -1,0 +1,56 @@
+[
+  {
+    "university": "示例大学A",
+    "province": "山东",
+    "year": 2024,
+    "min_rank": 10000,
+    "max_rank": 12000,
+    "avg_rank": 11000,
+    "plan_count": 100,
+    "actual_count": 105
+  },
+  {
+    "university": "示例大学A",
+    "province": "山东",
+    "year": 2023,
+    "min_rank": 9500,
+    "max_rank": 11000,
+    "avg_rank": 10200,
+    "plan_count": 95,
+    "actual_count": 98
+  },
+  {
+    "university": "示例大学A",
+    "province": "山东",
+    "year": 2022,
+    "min_rank": 10500,
+    "max_rank": 12500,
+    "avg_rank": 11500,
+    "plan_count": 100,
+    "actual_count": 100
+  },
+  {
+    "university": "示例大学B",
+    "province": "山东",
+    "year": 2024,
+    "min_rank": 20000,
+    "plan_count": 200,
+    "actual_count": 210
+  },
+  {
+    "university": "示例大学B",
+    "province": "山东",
+    "year": 2023,
+    "min_rank": 18000,
+    "plan_count": 190,
+    "actual_count": 195
+  },
+  {
+    "university": "示例大学B",
+    "province": "山东",
+    "year": 2022,
+    "min_rank": 21000,
+    "plan_count": 200,
+    "actual_count": 200
+  }
+]
